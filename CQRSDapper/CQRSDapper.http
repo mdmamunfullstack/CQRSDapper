@@ -1,0 +1,6 @@
+@CQRSDapper_HostAddress = http://localhost:5198
+
+GET {{CQRSDapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
